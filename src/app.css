@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  height: 100vh;
+  width: 100%;
+  background-color: #e7e7e9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+form {
+  height: 80%;
+  width: 30%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border: 1px solid #0f7ab8;
+  border-radius: 10px;
+}
+
+.block-field {
+  display: block;
+  width: 60%;
+  color: #0f7ab8;
+}
